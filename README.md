@@ -83,3 +83,9 @@ If something breaks or you have a question, leave a comment on its itch page and
 
 The other free samples are listed in the [Free Godot 4 VFX](https://github.com/kai777123/godot-4-free-vfx) collection, and each one has its own repository, like this one.
 
+## Guides
+
+- [How to make a sword trail and slash effect in Godot 4](https://kai777123.github.io/gennai-vfx/sword-trail-godot-4.html): a fading ribbon from the blade's base and tip, smoothing and slashes.
+- [Sword trail and slash in Godot 4](https://kai777123.github.io/gennai-vfx/vfx/sword-trail-and-slash-godot-4.html): with a demo that runs in the page.
+- [Why effects look different in Godot 4's Compatibility renderer and Web exports](https://kai777123.github.io/gennai-vfx/compatibility-renderer-vfx-godot-4.html): this sample runs on Forward+, Mobile and Compatibility, and this page shows what changes between them and why.
+- All guides and the full list of packs: [kai777123.github.io/gennai-vfx](https://kai777123.github.io/gennai-vfx/)
