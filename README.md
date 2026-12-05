@@ -78,3 +78,8 @@ If something breaks or you have a question, leave a comment on its itch page and
   bottom-right corner of the demo. The effects are unchanged.
 - 1.0.1 - No changes to the Lite (version number matches the full pack).
 - 1.0 - First release.
+
+## More free Godot 4 VFX
+
+The other free samples are listed in the [Free Godot 4 VFX](https://github.com/kai777123/godot-4-free-vfx) collection, and each one has its own repository, like this one.
+
